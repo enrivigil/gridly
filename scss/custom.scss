@@ -1,0 +1,11 @@
+// custom variables
+@import "variables";
+
+// bootstrap
+@import "../node_modules/bootstrap/scss/bootstrap.scss";
+
+// custom styles
+@import "layout";
+@import "sidebar";
+@import "theme";
+@import "buttons";

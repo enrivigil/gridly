@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en" data-bs-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gridly — Admin bootstrap starter template</title>
+  <script src="https://unpkg.com/feather-icons"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Reddit+Mono:wght@200..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./dist/css/custom.css">
+</head>
+
+<body>
+
+  <nav class="app-navbar navbar bg-body-tertiary">
+    <div class="container-fluid align-items-center">
+      <div class="d-flex align-items-center gap-1">
+        <button type="button" class="btn px-2 d-block d-lg-none" data-bs-toggle="offcanvas"
+          data-bs-target="#app-sidebar-mobile">
+          <i data-feather="sidebar"></i>
+        </button>
+        <a href="#" class="navbar-brand fw-semibold">Gridly</a>
+      </div>
+      <div>
+        <ul class="nav align-items-center">
+          <li class="nav-item">
+            <div class="dropdown">
+              <button type="button" class="btn dropdown-toggle" data-bs-toggle="dropdown">Felix Sparks</button>
+              <ul class="dropdown-menu dropdown-menu-end">
+                <li><a href="#" class="dropdown-item">Profile</a></li>
+                <li><a href="#" class="dropdown-item">Settings</a></li>
+                <li><a href="#" class="dropdown-item">Sign out</a></li>
+              </ul>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="app-wrapper d-flex border-top">
+    <aside class="app-sidebar border-end d-none d-lg-block">
+      <div class="container-fluid py-3">
+        <nav>
+          <ul class="nav flex-column">
+            <li class="nav-item">
+              <a href="#" class="nav-link rounded d-flex align-items-center gap-2">
+                <i data-feather="pie-chart"></i>
+                <span>Analytics</span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <hr class="my-1">
+            </li>
+            <li class="nav-item">
+              <a href="#" class="nav-link rounded d-flex align-items-center gap-2 active">
+                <i data-feather="user"></i>
+                <span>Customers</span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="#" class="nav-link rounded d-flex align-items-center gap-2">
+                <i data-feather="clipboard"></i>
+                <span>Bills</span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <hr class="my-1">
+            </li>
+            <li class="nav-item">
+              <a href="#" class="nav-link rounded d-flex align-items-center gap-2">
+                <i data-feather="log-out"></i>
+                <span>Sign out</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </aside>
+    <div class="app-content">
+      <div class="container-fluid py-3">
+        Content here
+      </div>
+    </div>
+  </div>
+
+  <div class="app-sidebar-mobile offcanvas offcanvas-start" tabindex="-1" id="app-sidebar-mobile">
+    <div class="offcanvas-header">
+      <h5 class="offcanvas-title fw-semibold">Gridly</h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body">
+      <nav>
+        <ul class="nav flex-column">
+          <li class="nav-item">
+            <a href="#" class="nav-link rounded d-flex align-items-center gap-2">
+              <i data-feather="pie-chart"></i>
+              <span>Analytics</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <hr class="my-1">
+          </li>
+          <li class="nav-item">
+            <a href="#" class="nav-link rounded d-flex align-items-center gap-2 active">
+              <i data-feather="user"></i>
+              <span>Customers</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="#" class="nav-link rounded d-flex align-items-center gap-2">
+              <i data-feather="clipboard"></i>
+              <span>Bills</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <hr class="my-1">
+          </li>
+          <li class="nav-item">
+            <a href="#" class="nav-link rounded d-flex align-items-center gap-2">
+              <i data-feather="log-out"></i>
+              <span>Sign out</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+
+  <script src="./node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    feather.replace();
+  </script>
+</body>
+
+</html>

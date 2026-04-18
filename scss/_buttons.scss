@@ -1,0 +1,23 @@
+.btn {
+  &-primary {
+    --bs-btn-bg: #{$primary};
+    --bs-btn-border-color: #{$primary};
+
+    --bs-btn-hover-bg: #{shade-color($primary, 5%)};
+    --bs-btn-hover-border-color: #{shade-color($primary, 5%)};
+
+    --bs-btn-active-bg: #{shade-color($primary, 10%)};
+    --bs-btn-active-border-color: #{shade-color($primary, 10%)};
+  }
+
+  &-secondary {
+    --bs-btn-bg: #{$secondary};
+    --bs-btn-border-color: #{$secondary};
+
+    --bs-btn-hover-bg: #{shade-color($secondary, 5%)};
+    --bs-btn-hover-border-color: #{shade-color($secondary, 5%)};
+
+    --bs-btn-active-bg: #{shade-color($secondary, 10%)};
+    --bs-btn-active-border-color: #{shade-color($secondary, 10%)};
+  }
+}

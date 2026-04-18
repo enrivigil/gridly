@@ -1,0 +1,25 @@
+[data-bs-theme="light"] {
+  .app-sidebar-mobile,
+  .app-sidebar {
+    .nav-link {
+
+      &:hover,
+      &.active {
+        background-color: $gray-100;
+      }
+    }
+  }
+}
+
+[data-bs-theme="dark"] {
+  .app-sidebar-mobile,
+  .app-sidebar {
+    .nav-link {
+
+      &:hover,
+      &.active {
+        background-color: rgba($white, .0375);
+      }
+    }
+  }
+}

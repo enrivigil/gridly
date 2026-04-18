@@ -1,0 +1,32 @@
+.app-sidebar-mobile,
+.app-sidebar {
+  .nav-link {
+    color: inherit;
+
+    &:hover,
+    &.active {
+      color: $primary;
+    }
+
+    &.active {
+      position: relative;
+
+      &::before {
+        background-color: $primary;
+        border-top-right-radius: 2px;
+        border-bottom-right-radius: 2px;
+        content: '';
+        height: 40%;
+        left: 0;
+        position: absolute;
+        transform: translateY(-50%);
+        top: 50%;
+        width: 4px;
+      }
+    }
+  }
+
+  hr {
+    opacity: .0375;
+  }
+}

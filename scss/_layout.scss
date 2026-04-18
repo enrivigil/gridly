@@ -1,0 +1,32 @@
+.feather {
+  width: 18px;
+  height: 18px;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  fill: none;
+}
+
+.app {
+  $sidebar-width: 280px;
+
+  &-wrapper {
+    min-height: calc(100vh - 53px);
+  }
+
+  &-sidebar-mobile,
+  &-sidebar {
+    width: $sidebar-width !important;
+  }
+
+  &-content {
+    width: calc(100vw - $sidebar-width);
+  }
+
+  @media screen and (max-width: 992px) {
+    &-content {
+      width: 100%;
+    }
+  }
+}
